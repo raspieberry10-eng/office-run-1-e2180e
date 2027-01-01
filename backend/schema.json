@@ -1,0 +1,247 @@
+{
+  "title": "Lab Booking",
+  "link": "Book",
+  "collections": [
+    {
+      "name": "tests",
+      "label": "Test catalog",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Test name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "category",
+          "label": "Category",
+          "type": "choice",
+          "required": true,
+          "options": [
+            "Pathology",
+            "Radiology",
+            "Cardiology",
+            "General"
+          ]
+        },
+        {
+          "name": "sample",
+          "label": "Sample type",
+          "type": "choice",
+          "required": false,
+          "options": [
+            "Blood",
+            "Urine",
+            "Swab",
+            "Imaging scan"
+          ]
+        },
+        {
+          "name": "preparation",
+          "label": "Preparation before test",
+          "type": "textarea",
+          "required": false
+        },
+        {
+          "name": "turnaround",
+          "label": "Report turnaround",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "home_collection",
+          "label": "Home collection available",
+          "type": "choice",
+          "required": false,
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "seed": [
+        {
+          "name": "Complete Blood Count",
+          "preparation": "No special preparation required.",
+          "turnaround": "Same day"
+        },
+        {
+          "name": "Fasting Blood Sugar",
+          "preparation": "Fast for 8 hours before the sample is taken.",
+          "turnaround": "Same day"
+        },
+        {
+          "name": "Lipid Profile",
+          "preparation": "Fast for 10 hours; water is allowed.",
+          "turnaround": "Within 24 hours"
+        },
+        {
+          "name": "Chest X-Ray",
+          "preparation": "Remove metal objects and inform staff of pregnancy.",
+          "turnaround": "Within 24 hours"
+        }
+      ]
+    },
+    {
+      "name": "branches",
+      "label": "Collection centres",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Centre name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "area",
+          "label": "Area",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "open_hours",
+          "label": "Opening hours",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "home_collection",
+          "label": "Home collection available",
+          "type": "choice",
+          "required": false,
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "seed": [
+        {
+          "name": "Branch 1",
+          "area": "Central zone",
+          "open_hours": "Morning to evening"
+        },
+        {
+          "name": "Branch 2",
+          "area": "North zone",
+          "open_hours": "Morning to evening"
+        },
+        {
+          "name": "Branch 3",
+          "area": "East zone",
+          "open_hours": "Morning to afternoon"
+        },
+        {
+          "name": "Branch 4",
+          "area": "West zone",
+          "open_hours": "Morning to evening"
+        }
+      ]
+    },
+    {
+      "name": "appointments",
+      "label": "Book a test",
+      "kind": "request",
+      "fields": [
+        {
+          "name": "patient",
+          "label": "Your name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone number",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "test",
+          "label": "Test",
+          "type": "ref",
+          "required": true,
+          "from": "tests"
+        },
+        {
+          "name": "branch",
+          "label": "Collection centre",
+          "type": "ref",
+          "required": true,
+          "from": "branches"
+        },
+        {
+          "name": "date",
+          "label": "Preferred date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "time",
+          "label": "Preferred time",
+          "type": "time",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email (for a confirmation)",
+          "type": "email",
+          "required": false
+        }
+      ],
+      "seed": []
+    },
+    {
+      "name": "home_visits",
+      "label": "Request home collection",
+      "kind": "request",
+      "fields": [
+        {
+          "name": "patient",
+          "label": "Your name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone number",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "test",
+          "label": "Test",
+          "type": "ref",
+          "required": true,
+          "from": "tests"
+        },
+        {
+          "name": "visit_address",
+          "label": "Address for the visit",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "name": "date",
+          "label": "Preferred date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "time",
+          "label": "Preferred time",
+          "type": "time",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email (for a confirmation)",
+          "type": "email",
+          "required": false
+        }
+      ],
+      "seed": []
+    }
+  ]
+}
