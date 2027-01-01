@@ -1,0 +1,126 @@
+{
+  "brand": "Diagnostic Lab",
+  "tagline": "Precision testing with care and convenience",
+  "theme": "sky",
+  "notice": "",
+  "hero": {
+    "title": "Book your lab test with confidence",
+    "text": "Request a centre appointment or home collection in just a few steps. Clear test information and a simple booking process help you plan your visit with peace of mind.",
+    "cta": "Book a test"
+  },
+  "highlights": [
+    {
+      "icon": "🧪",
+      "title": "Clear test information",
+      "text": "Find straightforward details to help you choose the right test. Review your selection before sending your booking request."
+    },
+    {
+      "icon": "🏠",
+      "title": "Home collection option",
+      "text": "Request sample collection at your address on your preferred date and time. The team reviews each request individually."
+    },
+    {
+      "icon": "📱",
+      "title": "Easy on mobile",
+      "text": "Use a clean, mobile-friendly booking experience from your phone or computer. Only the essential details are requested."
+    }
+  ],
+  "services": [
+    {
+      "icon": "🩸",
+      "title": "Routine laboratory tests",
+      "text": "Request common diagnostic testing through a centre appointment or home collection request."
+    },
+    {
+      "icon": "🧪",
+      "title": "Centre collection",
+      "text": "Choose a collection centre and share your preferred date and time in the booking form."
+    },
+    {
+      "icon": "🏡",
+      "title": "Home collection",
+      "text": "Provide the address for the visit and your preferred schedule to request collection at home."
+    },
+    {
+      "icon": "🩺",
+      "title": "Clinician-requested tests",
+      "text": "Send the test name from your clinical request using the booking or home collection form."
+    },
+    {
+      "icon": "📋",
+      "title": "Guidance on test selection",
+      "text": "Review available test information to help identify the test relevant to your request."
+    },
+    {
+      "icon": "🔎",
+      "title": "Request status updates",
+      "text": "Each booking and home collection request is reviewed by the owner, who updates its status."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose how to be tested",
+      "text": "Select a centre appointment or home collection and complete the matching form."
+    },
+    {
+      "title": "Send your request",
+      "text": "Add your contact details, test, location and preferred date and time, then submit."
+    },
+    {
+      "title": "Check the status",
+      "text": "The owner reviews your request and updates its status, so sending the form is not an instant confirmation."
+    }
+  ],
+  "about": {
+    "title": "Careful testing, thoughtful service",
+    "paragraphs": [
+      "Our approach brings together diagnostic accuracy, respectful patient care and practical convenience. Every booking request is treated individually, whether it is for a collection centre or a home visit.",
+      "For patients and clinicians, the focus is on making test selection and appointment requests clear. You can send a request online and the owner manages its status from there."
+    ],
+    "values": [
+      {
+        "icon": "🎯",
+        "title": "Accuracy",
+        "text": "We put care and precision at the centre of laboratory work."
+      },
+      {
+        "icon": "💙",
+        "title": "Empathy",
+        "text": "We aim to make every request feel straightforward, calm and respectful."
+      },
+      {
+        "icon": "🤝",
+        "title": "Accessibility",
+        "text": "We offer simple digital booking alongside centre and home collection options."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "What details are needed to book a test?",
+      "a": "The booking form asks for your name, phone number, test, collection centre, preferred date, preferred time and an email address for confirmation."
+    },
+    {
+      "q": "How do I request home collection?",
+      "a": "Complete the home collection form with your name, phone number, test, address for the visit, preferred date, preferred time and email address."
+    },
+    {
+      "q": "Is my appointment confirmed as soon as I submit the form?",
+      "a": "No. Submitting the form sends a request for review, and the owner sets its status."
+    },
+    {
+      "q": "Can I pay, change or cancel a booking online?",
+      "a": "No. Online payment and online changes or cancellations are not offered through this website."
+    }
+  ],
+  "contact": {
+    "title": "Ready to request your test?",
+    "text": "Use Book a test for a collection centre or Request home collection for a visit to your address."
+  },
+  "look": "editorial",
+  "layout": {
+    "n": 2,
+    "hero": "split",
+    "cards": "tiles"
+  }
+}
